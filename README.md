@@ -14,7 +14,7 @@ checkpoint you used in that week's `WEEK_NN.md`.
 | checkpoint-02 | Bronze files + manifest | Week 3 | after the Week 2 due date |
 | checkpoint-03 | Silver Parquet + data-quality reports | Weeks 4-9 | after the Week 3 due date |
 | checkpoint-04 | Star-schema SQL + ERD | Week 5 | before Week 7 |
-| checkpoint-05 | dbt project with tests and the incremental fact | Weeks 6, 9 | before Week 7 |
+| checkpoint-05 | dbt project with tests and the incremental fact | Weeks 6, 8 (last step), 9 | before Week 7 |
 | checkpoint-06 | Prefect flow | Weeks 8, 10 | before Week 7 |
 | week07-full-year-silver | A year of silver trips for the Spark lab | Week 7 | before Week 7 |
 | week10-fixture | The incident data | Week 10 | start of Week 10 |
